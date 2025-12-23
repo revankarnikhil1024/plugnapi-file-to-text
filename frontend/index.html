@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PlugNAPI – File to Text API</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>PlugNAPI</h1>
+    <p>Convert PDF, DOCX, and TXT files into clean text via API</p>
+  </header>
+
+  <section class="box">
+    <h2>What it does</h2>
+    <ul>
+      <li>PDF → Text</li>
+      <li>DOCX → Text</li>
+      <li>TXT → Text</li>
+    </ul>
+    <p>Boring. Reliable. Built for developers.</p>
+  </section>
+
+  <section class="box">
+    <h2>Pricing</h2>
+    <ul>
+      <li><strong>Free:</strong> 50 files / month</li>
+      <li><strong>Paid:</strong> ₹499 / month (500 files)</li>
+      <li>Max file size: 10MB</li>
+      <li>Max PDF pages: 50</li>
+    </ul>
+  </section>
+
+  <section class="box">
+    <h2>Try the API</h2>
+
+    <label>API Key</label>
+    <input id="apiKey" type="text" placeholder="plugnapi_test_123" />
+
+    <label>Select File</label>
+    <input id="fileInput" type="file" />
+
+    <button onclick="uploadFile()">Convert to Text</button>
+
+    <pre id="output"></pre>
+  </section>
+
+  <footer>
+    <p>© PlugNAPI</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
